@@ -8,6 +8,7 @@ import {
   Command,
   Frame,
   GalleryVerticalEnd,
+  LogOut,
   Map,
   PieChart,
   Settings2,
@@ -25,7 +26,7 @@ import {
 import { TeamSwitcher } from "./team-switcher"
 import { NavMain } from "./nav-main"
 import { NavProjects } from "./nav-projects"
-import { NavUser } from "./nav-user"
+import { Button } from "./button"
 
 // This is sample data.
 const data = {
@@ -36,9 +37,8 @@ const data = {
   },
   teams: [
     {
-      name: "Acme Inc",
+      name: "Admin",
       logo: GalleryVerticalEnd,
-      plan: "Enterprise",
     },
     {
       name: "Acme Corp.",
@@ -56,7 +56,7 @@ const data = {
       title: "Playground",
       url: "#",
       icon: SquareTerminal,
-      isActive: true,
+      // isActive: true,
       items: [
         {
           title: "History",
@@ -168,7 +168,10 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
         <NavProjects projects={data.projects} />
       </SidebarContent>
       <SidebarFooter>
-        <NavUser user={data.user} />
+        <Button>
+          <LogOut />
+          Log out
+        </Button>
       </SidebarFooter>
       <SidebarRail />
     </Sidebar>

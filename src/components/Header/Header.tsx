@@ -31,8 +31,8 @@ const Header = () => {
                 <Button variant="ghost" size="icon">
                     <SunMoon />
                 </Button>
-                <Avatar className="h-8 w-8">
-                    <AvatarImage src="/avatars/shadcn.jpg" alt="User" />
+                <Avatar>
+                    <AvatarImage src="https://github.com/shadcn.png" />
                     <AvatarFallback>CN</AvatarFallback>
                 </Avatar>
             </div>

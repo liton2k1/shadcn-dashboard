@@ -1,11 +1,9 @@
-import LoginComponent from "@/components/LoginComponent/LoginComponent";
-
-
+import Login from "@/components/ui/login";
 
 const Home = () => {
   return (
     <div className="flex items-center justify-center h-screen">
-      <LoginComponent />
+      <Login />
     </div>
   );
 };

@@ -1,6 +1,5 @@
-import Header from "@/components/Header/Header";
 import { AppSidebar } from "@/components/ui/app-sidebar";
-
+import Header from "@/components/ui/header";
 import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar";
 
 
